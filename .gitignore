@@ -1,6 +1,5 @@
 .venv/
 v_env/
+Raw_data/
 __pycache__/
-*.csv
-*.zip
-*.npz
+.DS_Store
